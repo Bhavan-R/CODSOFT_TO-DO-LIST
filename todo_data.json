@@ -1,0 +1,14 @@
+[
+    {
+        "task": "Time to LeetCode",
+        "note": "11:00 PM - 12:00 PM",
+        "priority": "Medium",
+        "completed": false
+    },
+    {
+        "task": "Internship",
+        "note": "Complete Today's Task",
+        "priority": "High",
+        "completed": false
+    }
+]
